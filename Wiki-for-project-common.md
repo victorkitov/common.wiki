@@ -1,1 +1,1 @@
-Project common contains common convenient funtions for data analysis with python.
+Project common contains common convenient functions for data analysis with python.
